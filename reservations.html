@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Wilderness Getaway :: Reservations</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="css/pacific.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1><a href="index.html">Wilderness Getaway</a></h1>
+  </header>
+    <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="yurts.html">Yurts</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="events/events.html">Events</a></li>
+      <li><a href="reservations.html">Reservations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div id="wrapper">
+  <div id="reshero">
+  </div>
+  <main>
+    <h2>Reserve Your Wilderness Getaway</h2>
+	<p>Required fields are marked with an asterisk *</p>
+	 <form method="post" action="https://webdevbasics.net/scripts/pacific.php">
+       <label for="myFName">*First Name: </label><input type="text" id="myFName" name="myFName" required>
+       <label for="myLName">*Last Name: </label><input type="text" id="myLName" name="myLName" required>
+       <label for="myEmail">*E-mail: </label><input type="email" id="myEmail" name="myEmail" required>
+       <label for="myPhone">Phone: </label><input type="tel" id="myPhone" name="myPhone">
+       <label for="myDate">*Arrival Date: </label><input type="date" id="myDate" name="myDate" required>
+       <label for="myNights">*Nights: </label><input type="number" id="myNights" name="myNights" min="1" max="14" required>
+       <label for="myYurt">*Choose a Yurt: </label>
+       <select id="myYurt" name="myYurt" required>
+         <option value="">Select a yurt</option>
+         <option value="Mountain Retreat">Mountain Retreat - $260 per night</option>
+         <option value="Riverside Haven">Riverside Haven - $175 per night</option>
+         <option value="Lakeside Getaway">Lakeside Getaway - $400 per night</option>
+       </select>
+       <label>Optional Services: </label>
+       <div>
+         <label><input type="checkbox" name="breakfast" value="15"> Breakfast - $15 per person</label><br>
+         <label><input type="checkbox" name="kayak" value="30"> Lake Kayak Rental - $30</label><br>
+         <label><input type="checkbox" name="birdwatching" value="20"> Guided Birdwatching Hike - $20 per person</label>
+       </div>
+       <input type="submit" id="mySubmit" value="Make Reservation">
+	  </form>
+  </main>
+  <footer>
+Copyright &copy; 2026 Wilderness Getaway<br>
+<a href="mailto:info@wildernessgetaway.example">info@wildernessgetaway.example</a>
+  </footer>
+</div>
+</body>
+</html>
