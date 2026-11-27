@@ -78,6 +78,13 @@ dt { color: #294B3B;
                background-repeat: no-repeat;
                background-size: 200% 100%;
 }
+#map {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid #555;
+    margin: 20px auto;
+}
 #mobile  { display: inline; }	
 #desktop { display: none; }
 section {  padding-left: .5em;
